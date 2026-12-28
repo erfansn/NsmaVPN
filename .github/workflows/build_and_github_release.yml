@@ -73,6 +73,6 @@ jobs:
           name: app-release
 
       - name: Create release
-        uses: softprops/action-gh-release@v2.0.4
+        uses: softprops/action-gh-release@v2.6.2
         with:
           files: app-release.apk
